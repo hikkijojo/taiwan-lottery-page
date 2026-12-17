@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-12-17T18:00:01+08:00",
+  "generated_at": "2026-12-17T22:00:02+08:00",
   "disclaimer": "以下號碼依歷史統計產生，僅供娛樂參考，不保證中獎。",
   "games": [
     {
       "game_type": "power",
       "game_name": "威力彩",
       "draw_info": {
-        "next_draw_date": "2026-12-17",
-        "next_draw_number": "115000101",
+        "next_draw_date": "2026-12-21",
+        "next_draw_number": "115000102",
         "jackpot_kind": "guaranteed",
         "jackpot_value": "2.0億"
       },
       "pending": {
-        "based_on_draw_number": "115000100",
-        "target_draw_number": "115000101",
+        "based_on_draw_number": "115000101",
+        "target_draw_number": "115000102",
         "predictions": [
           {
             "strategy": "rank_mid",
             "strategy_label": "中位排名策略",
             "strategy_summary": "依全部歷史出現次數排名，加權偏好中間段號碼（避開極熱與極冷）",
             "numbers": [
-              5,
-              6,
-              7,
-              8,
-              10,
-              19
+              4,
+              19,
+              22,
+              25,
+              30,
+              38
             ],
-            "special": 2,
+            "special": 8,
             "status": "pending"
           },
           {
@@ -35,14 +35,14 @@
             "strategy_label": "熱號策略",
             "strategy_summary": "依全部歷史出現次數，選取頻率最高的號碼",
             "numbers": [
-              9,
-              18,
-              25,
-              26,
-              30,
-              34
+              1,
+              10,
+              20,
+              28,
+              34,
+              35
             ],
-            "special": 7,
+            "special": 3,
             "status": "pending"
           },
           {
@@ -51,13 +51,13 @@
             "strategy_summary": "依全部歷史出現次數，選取頻率最低的號碼",
             "numbers": [
               5,
-              10,
-              21,
-              30,
+              13,
+              18,
               32,
-              34
+              34,
+              37
             ],
-            "special": 6,
+            "special": 4,
             "status": "pending"
           },
           {
@@ -65,14 +65,14 @@
             "strategy_label": "遺漏策略",
             "strategy_summary": "依目前連續未開期數，選取遺漏最久的號碼",
             "numbers": [
-              6,
-              22,
-              26,
+              2,
+              11,
               27,
               32,
-              33
+              35,
+              36
             ],
-            "special": 5,
+            "special": 8,
             "status": "pending"
           },
           {
@@ -81,13 +81,13 @@
             "strategy_summary": "冷熱、遺漏、奇偶與區間分布綜合平衡",
             "numbers": [
               4,
-              9,
-              14,
-              15,
-              22,
-              30
+              5,
+              6,
+              11,
+              33,
+              38
             ],
-            "special": 7,
+            "special": 4,
             "status": "pending"
           },
           {
@@ -95,44 +95,249 @@
             "strategy_label": "加權隨機策略",
             "strategy_summary": "依出現頻率加權抽樣（固定種子，結果可重現）",
             "numbers": [
-              14,
+              1,
+              10,
               16,
-              17,
-              27,
-              31,
-              34
+              21,
+              29,
+              30
             ],
-            "special": 4,
+            "special": 2,
             "status": "pending"
           }
         ],
         "blind_zone": {
           "numbers": [
-            1,
-            2,
             3,
-            11,
+            7,
+            8,
+            9,
             12,
-            13,
-            20,
+            14,
+            15,
+            17,
             23,
             24,
-            28,
-            29,
-            35,
-            36,
-            37,
-            38
+            26,
+            31
           ],
           "zone2": [
             1,
-            3,
-            8
+            5,
+            6,
+            7
           ],
-          "union_count": 23
+          "union_count": 26
         }
       },
       "recent_evaluated": [
+        {
+          "based_on_draw_number": "115000100",
+          "target_draw_number": "115000101",
+          "target_draw_date": "2026-12-17",
+          "predictions": [
+            {
+              "strategy": "rank_mid",
+              "strategy_label": "中位排名策略",
+              "strategy_summary": "依全部歷史出現次數排名，加權偏好中間段號碼（避開極熱與極冷）",
+              "numbers": [
+                5,
+                6,
+                7,
+                8,
+                10,
+                19
+              ],
+              "special": 2,
+              "status": "evaluated",
+              "main_hit": 2,
+              "zone2_hit": false,
+              "jackpot_match": false,
+              "actual_numbers": [
+                2,
+                5,
+                8,
+                14,
+                22,
+                29
+              ],
+              "actual_special": 1,
+              "prize_tier": "none"
+            },
+            {
+              "strategy": "hot",
+              "strategy_label": "熱號策略",
+              "strategy_summary": "依全部歷史出現次數，選取頻率最高的號碼",
+              "numbers": [
+                9,
+                18,
+                25,
+                26,
+                30,
+                34
+              ],
+              "special": 7,
+              "status": "evaluated",
+              "main_hit": 0,
+              "zone2_hit": false,
+              "jackpot_match": false,
+              "actual_numbers": [
+                2,
+                5,
+                8,
+                14,
+                22,
+                29
+              ],
+              "actual_special": 1,
+              "prize_tier": "none"
+            },
+            {
+              "strategy": "cold",
+              "strategy_label": "冷號策略",
+              "strategy_summary": "依全部歷史出現次數，選取頻率最低的號碼",
+              "numbers": [
+                5,
+                10,
+                21,
+                30,
+                32,
+                34
+              ],
+              "special": 6,
+              "status": "evaluated",
+              "main_hit": 1,
+              "zone2_hit": false,
+              "jackpot_match": false,
+              "actual_numbers": [
+                2,
+                5,
+                8,
+                14,
+                22,
+                29
+              ],
+              "actual_special": 1,
+              "prize_tier": "none"
+            },
+            {
+              "strategy": "overdue",
+              "strategy_label": "遺漏策略",
+              "strategy_summary": "依目前連續未開期數，選取遺漏最久的號碼",
+              "numbers": [
+                6,
+                22,
+                26,
+                27,
+                32,
+                33
+              ],
+              "special": 5,
+              "status": "evaluated",
+              "main_hit": 1,
+              "zone2_hit": false,
+              "jackpot_match": false,
+              "actual_numbers": [
+                2,
+                5,
+                8,
+                14,
+                22,
+                29
+              ],
+              "actual_special": 1,
+              "prize_tier": "none"
+            },
+            {
+              "strategy": "balanced",
+              "strategy_label": "均衡策略",
+              "strategy_summary": "冷熱、遺漏、奇偶與區間分布綜合平衡",
+              "numbers": [
+                4,
+                9,
+                14,
+                15,
+                22,
+                30
+              ],
+              "special": 7,
+              "status": "evaluated",
+              "main_hit": 2,
+              "zone2_hit": false,
+              "jackpot_match": false,
+              "actual_numbers": [
+                2,
+                5,
+                8,
+                14,
+                22,
+                29
+              ],
+              "actual_special": 1,
+              "prize_tier": "none"
+            },
+            {
+              "strategy": "weighted_random",
+              "strategy_label": "加權隨機策略",
+              "strategy_summary": "依出現頻率加權抽樣（固定種子，結果可重現）",
+              "numbers": [
+                14,
+                16,
+                17,
+                27,
+                31,
+                34
+              ],
+              "special": 4,
+              "status": "evaluated",
+              "main_hit": 1,
+              "zone2_hit": false,
+              "jackpot_match": false,
+              "actual_numbers": [
+                2,
+                5,
+                8,
+                14,
+                22,
+                29
+              ],
+              "actual_special": 1,
+              "prize_tier": "none"
+            }
+          ],
+          "blind_zone": {
+            "numbers": [
+              1,
+              2,
+              3,
+              11,
+              12,
+              13,
+              20,
+              23,
+              24,
+              28,
+              29,
+              35,
+              36,
+              37,
+              38
+            ],
+            "zone2": [
+              1,
+              3,
+              8
+            ],
+            "union_count": 23,
+            "actual_hits": [
+              2,
+              29
+            ],
+            "actual_zone2": 1,
+            "actual_zone2_hit": true,
+            "hit_count": 2
+          }
+        },
         {
           "based_on_draw_number": "115000099",
           "target_draw_number": "115000100",
@@ -546,224 +751,13 @@
             "actual_zone2_hit": true,
             "hit_count": 1
           }
-        },
-        {
-          "based_on_draw_number": "115000097",
-          "target_draw_number": "115000098",
-          "target_draw_date": "2026-12-07",
-          "predictions": [
-            {
-              "strategy": "rank_mid",
-              "strategy_label": "中位排名策略",
-              "strategy_summary": "依全部歷史出現次數排名，加權偏好中間段號碼（避開極熱與極冷）",
-              "numbers": [
-                4,
-                28,
-                29,
-                32,
-                34,
-                36
-              ],
-              "special": 8,
-              "status": "evaluated",
-              "main_hit": 1,
-              "zone2_hit": false,
-              "jackpot_match": false,
-              "actual_numbers": [
-                3,
-                5,
-                15,
-                17,
-                25,
-                34
-              ],
-              "actual_special": 2,
-              "prize_tier": "none"
-            },
-            {
-              "strategy": "hot",
-              "strategy_label": "熱號策略",
-              "strategy_summary": "依全部歷史出現次數，選取頻率最高的號碼",
-              "numbers": [
-                4,
-                7,
-                18,
-                23,
-                29,
-                30
-              ],
-              "special": 8,
-              "status": "evaluated",
-              "main_hit": 0,
-              "zone2_hit": false,
-              "jackpot_match": false,
-              "actual_numbers": [
-                3,
-                5,
-                15,
-                17,
-                25,
-                34
-              ],
-              "actual_special": 2,
-              "prize_tier": "none"
-            },
-            {
-              "strategy": "cold",
-              "strategy_label": "冷號策略",
-              "strategy_summary": "依全部歷史出現次數，選取頻率最低的號碼",
-              "numbers": [
-                9,
-                10,
-                11,
-                28,
-                34,
-                36
-              ],
-              "special": 7,
-              "status": "evaluated",
-              "main_hit": 1,
-              "zone2_hit": false,
-              "jackpot_match": false,
-              "actual_numbers": [
-                3,
-                5,
-                15,
-                17,
-                25,
-                34
-              ],
-              "actual_special": 2,
-              "prize_tier": "none"
-            },
-            {
-              "strategy": "overdue",
-              "strategy_label": "遺漏策略",
-              "strategy_summary": "依目前連續未開期數，選取遺漏最久的號碼",
-              "numbers": [
-                16,
-                21,
-                22,
-                25,
-                33,
-                34
-              ],
-              "special": 5,
-              "status": "evaluated",
-              "main_hit": 2,
-              "zone2_hit": false,
-              "jackpot_match": false,
-              "actual_numbers": [
-                3,
-                5,
-                15,
-                17,
-                25,
-                34
-              ],
-              "actual_special": 2,
-              "prize_tier": "none"
-            },
-            {
-              "strategy": "balanced",
-              "strategy_label": "均衡策略",
-              "strategy_summary": "冷熱、遺漏、奇偶與區間分布綜合平衡",
-              "numbers": [
-                4,
-                9,
-                11,
-                27,
-                29,
-                30
-              ],
-              "special": 1,
-              "status": "evaluated",
-              "main_hit": 0,
-              "zone2_hit": false,
-              "jackpot_match": false,
-              "actual_numbers": [
-                3,
-                5,
-                15,
-                17,
-                25,
-                34
-              ],
-              "actual_special": 2,
-              "prize_tier": "none"
-            },
-            {
-              "strategy": "weighted_random",
-              "strategy_label": "加權隨機策略",
-              "strategy_summary": "依出現頻率加權抽樣（固定種子，結果可重現）",
-              "numbers": [
-                4,
-                6,
-                8,
-                21,
-                24,
-                36
-              ],
-              "special": 8,
-              "status": "evaluated",
-              "main_hit": 0,
-              "zone2_hit": false,
-              "jackpot_match": false,
-              "actual_numbers": [
-                3,
-                5,
-                15,
-                17,
-                25,
-                34
-              ],
-              "actual_special": 2,
-              "prize_tier": "none"
-            }
-          ],
-          "blind_zone": {
-            "numbers": [
-              1,
-              2,
-              3,
-              5,
-              12,
-              13,
-              14,
-              15,
-              17,
-              19,
-              20,
-              26,
-              31,
-              35,
-              37,
-              38
-            ],
-            "zone2": [
-              2,
-              3,
-              4,
-              6
-            ],
-            "union_count": 22,
-            "actual_hits": [
-              3,
-              5,
-              15,
-              17
-            ],
-            "actual_zone2": 2,
-            "actual_zone2_hit": true,
-            "hit_count": 4
-          }
         }
       ],
       "stats": {
-        "as_of_draw_number": "115000100",
-        "as_of_draw_date": "2026-12-14",
+        "as_of_draw_number": "115000101",
+        "as_of_draw_date": "2026-12-17",
         "range": "all",
-        "total_draws": 1874,
+        "total_draws": 1875,
         "hot_numbers": [
           24,
           3,
@@ -775,7 +769,7 @@
           32
         ],
         "max_overdue": {
-          "number": 22,
+          "number": 32,
           "draws_since": 15
         },
         "frequency_top": [
@@ -801,16 +795,16 @@
           },
           {
             "number": 14,
-            "count": 315,
+            "count": 316,
             "rank": 5
           },
           {
-            "number": 15,
-            "count": 315,
+            "number": 29,
+            "count": 316,
             "rank": 6
           },
           {
-            "number": 29,
+            "number": 15,
             "count": 315,
             "rank": 7
           },
@@ -845,64 +839,59 @@
             "rank": 13
           },
           {
-            "number": 17,
+            "number": 8,
             "count": 303,
             "rank": 14
           },
           {
-            "number": 8,
-            "count": 302,
+            "number": 17,
+            "count": 303,
             "rank": 15
           }
         ],
         "overdue_top": [
           {
-            "number": 22,
+            "number": 32,
             "draws_since": 15
           },
           {
-            "number": 32,
+            "number": 11,
             "draws_since": 14
           },
           {
-            "number": 11,
+            "number": 4,
             "draws_since": 13
           },
           {
-            "number": 4,
-            "draws_since": 12
-          },
-          {
             "number": 6,
-            "draws_since": 10
+            "draws_since": 11
           },
           {
             "number": 27,
-            "draws_since": 10
-          },
-          {
-            "number": 8,
-            "draws_since": 8
+            "draws_since": 11
           },
           {
             "number": 13,
-            "draws_since": 7
+            "draws_since": 8
           },
           {
             "number": 33,
+            "draws_since": 8
+          },
+          {
+            "number": 16,
             "draws_since": 7
           },
           {
-            "number": 2,
+            "number": 1,
+            "draws_since": 6
+          },
+          {
+            "number": 21,
             "draws_since": 6
           }
         ],
         "odd_even_trend": [
-          {
-            "draw_number": "115000071",
-            "odd": 4,
-            "even": 2
-          },
           {
             "draw_number": "115000072",
             "odd": 4,
@@ -1047,10 +1036,28 @@
             "draw_number": "115000100",
             "odd": 1,
             "even": 5
+          },
+          {
+            "draw_number": "115000101",
+            "odd": 2,
+            "even": 4
           }
         ]
       },
       "recent_draws": [
+        {
+          "draw_number": "115000101",
+          "draw_date": "2026-12-17",
+          "numbers": [
+            2,
+            5,
+            8,
+            14,
+            22,
+            29
+          ],
+          "special": 1
+        },
         {
           "draw_number": "115000100",
           "draw_date": "2026-12-14",
@@ -1165,19 +1172,6 @@
             8,
             14,
             28
-          ],
-          "special": 2
-        },
-        {
-          "draw_number": "115000091",
-          "draw_date": "2026-11-12",
-          "numbers": [
-            7,
-            9,
-            15,
-            23,
-            25,
-            35
           ],
           "special": 2
         }
@@ -2327,25 +2321,25 @@
       "game_type": "539",
       "game_name": "今彩539",
       "draw_info": {
-        "next_draw_date": "2026-12-17",
-        "next_draw_number": "115000304",
+        "next_draw_date": "2026-12-18",
+        "next_draw_number": "115000305",
         "jackpot_kind": "fixed",
         "jackpot_value": "800萬"
       },
       "pending": {
-        "based_on_draw_number": "115000303",
-        "target_draw_number": "115000304",
+        "based_on_draw_number": "115000304",
+        "target_draw_number": "115000305",
         "predictions": [
           {
             "strategy": "rank_mid",
             "strategy_label": "中位排名策略",
             "strategy_summary": "依全部歷史出現次數排名，加權偏好中間段號碼（避開極熱與極冷）",
             "numbers": [
-              2,
+              11,
               13,
-              19,
-              37,
-              38
+              15,
+              22,
+              34
             ],
             "special": null,
             "status": "pending"
@@ -2355,11 +2349,11 @@
             "strategy_label": "熱號策略",
             "strategy_summary": "依全部歷史出現次數，選取頻率最高的號碼",
             "numbers": [
-              4,
-              8,
-              12,
-              18,
-              24
+              1,
+              21,
+              26,
+              27,
+              37
             ],
             "special": null,
             "status": "pending"
@@ -2369,11 +2363,11 @@
             "strategy_label": "冷號策略",
             "strategy_summary": "依全部歷史出現次數，選取頻率最低的號碼",
             "numbers": [
-              6,
+              2,
               9,
-              12,
-              24,
-              29
+              15,
+              22,
+              38
             ],
             "special": null,
             "status": "pending"
@@ -2383,11 +2377,11 @@
             "strategy_label": "遺漏策略",
             "strategy_summary": "依目前連續未開期數，選取遺漏最久的號碼",
             "numbers": [
-              3,
-              15,
-              18,
-              22,
-              23
+              5,
+              7,
+              19,
+              31,
+              36
             ],
             "special": null,
             "status": "pending"
@@ -2397,11 +2391,11 @@
             "strategy_label": "均衡策略",
             "strategy_summary": "冷熱、遺漏、奇偶與區間分布綜合平衡",
             "numbers": [
-              1,
+              7,
               13,
-              24,
-              30,
-              34
+              23,
+              29,
+              37
             ],
             "special": null,
             "status": "pending"
@@ -2411,11 +2405,11 @@
             "strategy_label": "加權隨機策略",
             "strategy_summary": "依出現頻率加權抽樣（固定種子，結果可重現）",
             "numbers": [
-              12,
-              31,
-              32,
+              4,
+              14,
+              27,
               33,
-              35
+              38
             ],
             "special": null,
             "status": "pending"
@@ -2423,26 +2417,196 @@
         ],
         "blind_zone": {
           "numbers": [
-            5,
-            7,
+            3,
+            6,
+            8,
             10,
-            11,
-            14,
+            12,
             16,
             17,
+            18,
             20,
-            21,
+            24,
             25,
-            26,
-            27,
             28,
-            36,
+            30,
+            32,
+            35,
             39
           ],
-          "union_count": 24
+          "union_count": 23
         }
       },
       "recent_evaluated": [
+        {
+          "based_on_draw_number": "115000303",
+          "target_draw_number": "115000304",
+          "target_draw_date": "2026-12-17",
+          "predictions": [
+            {
+              "strategy": "rank_mid",
+              "strategy_label": "中位排名策略",
+              "strategy_summary": "依全部歷史出現次數排名，加權偏好中間段號碼（避開極熱與極冷）",
+              "numbers": [
+                2,
+                13,
+                19,
+                37,
+                38
+              ],
+              "special": null,
+              "status": "evaluated",
+              "main_hit": 0,
+              "actual_numbers": [
+                6,
+                8,
+                17,
+                29,
+                33
+              ],
+              "prize_tier": "none"
+            },
+            {
+              "strategy": "hot",
+              "strategy_label": "熱號策略",
+              "strategy_summary": "依全部歷史出現次數，選取頻率最高的號碼",
+              "numbers": [
+                4,
+                8,
+                12,
+                18,
+                24
+              ],
+              "special": null,
+              "status": "evaluated",
+              "main_hit": 1,
+              "actual_numbers": [
+                6,
+                8,
+                17,
+                29,
+                33
+              ],
+              "prize_tier": "none"
+            },
+            {
+              "strategy": "cold",
+              "strategy_label": "冷號策略",
+              "strategy_summary": "依全部歷史出現次數，選取頻率最低的號碼",
+              "numbers": [
+                6,
+                9,
+                12,
+                24,
+                29
+              ],
+              "special": null,
+              "status": "evaluated",
+              "main_hit": 2,
+              "actual_numbers": [
+                6,
+                8,
+                17,
+                29,
+                33
+              ],
+              "prize_tier": "none"
+            },
+            {
+              "strategy": "overdue",
+              "strategy_label": "遺漏策略",
+              "strategy_summary": "依目前連續未開期數，選取遺漏最久的號碼",
+              "numbers": [
+                3,
+                15,
+                18,
+                22,
+                23
+              ],
+              "special": null,
+              "status": "evaluated",
+              "main_hit": 0,
+              "actual_numbers": [
+                6,
+                8,
+                17,
+                29,
+                33
+              ],
+              "prize_tier": "none"
+            },
+            {
+              "strategy": "balanced",
+              "strategy_label": "均衡策略",
+              "strategy_summary": "冷熱、遺漏、奇偶與區間分布綜合平衡",
+              "numbers": [
+                1,
+                13,
+                24,
+                30,
+                34
+              ],
+              "special": null,
+              "status": "evaluated",
+              "main_hit": 0,
+              "actual_numbers": [
+                6,
+                8,
+                17,
+                29,
+                33
+              ],
+              "prize_tier": "none"
+            },
+            {
+              "strategy": "weighted_random",
+              "strategy_label": "加權隨機策略",
+              "strategy_summary": "依出現頻率加權抽樣（固定種子，結果可重現）",
+              "numbers": [
+                12,
+                31,
+                32,
+                33,
+                35
+              ],
+              "special": null,
+              "status": "evaluated",
+              "main_hit": 1,
+              "actual_numbers": [
+                6,
+                8,
+                17,
+                29,
+                33
+              ],
+              "prize_tier": "none"
+            }
+          ],
+          "blind_zone": {
+            "numbers": [
+              5,
+              7,
+              10,
+              11,
+              14,
+              16,
+              17,
+              20,
+              21,
+              25,
+              26,
+              27,
+              28,
+              36,
+              39
+            ],
+            "union_count": 24,
+            "actual_hits": [
+              17
+            ],
+            "hit_count": 1
+          }
+        },
         {
           "based_on_draw_number": "115000302",
           "target_draw_number": "115000303",
@@ -2785,190 +2949,13 @@
             ],
             "hit_count": 2
           }
-        },
-        {
-          "based_on_draw_number": "115000300",
-          "target_draw_number": "115000301",
-          "target_draw_date": "2026-12-14",
-          "predictions": [
-            {
-              "strategy": "rank_mid",
-              "strategy_label": "中位排名策略",
-              "strategy_summary": "依全部歷史出現次數排名，加權偏好中間段號碼（避開極熱與極冷）",
-              "numbers": [
-                1,
-                6,
-                14,
-                17,
-                18
-              ],
-              "special": null,
-              "status": "evaluated",
-              "main_hit": 0,
-              "actual_numbers": [
-                2,
-                5,
-                10,
-                25,
-                39
-              ],
-              "prize_tier": "none"
-            },
-            {
-              "strategy": "hot",
-              "strategy_label": "熱號策略",
-              "strategy_summary": "依全部歷史出現次數，選取頻率最高的號碼",
-              "numbers": [
-                11,
-                12,
-                13,
-                33,
-                38
-              ],
-              "special": null,
-              "status": "evaluated",
-              "main_hit": 0,
-              "actual_numbers": [
-                2,
-                5,
-                10,
-                25,
-                39
-              ],
-              "prize_tier": "none"
-            },
-            {
-              "strategy": "cold",
-              "strategy_label": "冷號策略",
-              "strategy_summary": "依全部歷史出現次數，選取頻率最低的號碼",
-              "numbers": [
-                14,
-                16,
-                22,
-                24,
-                33
-              ],
-              "special": null,
-              "status": "evaluated",
-              "main_hit": 0,
-              "actual_numbers": [
-                2,
-                5,
-                10,
-                25,
-                39
-              ],
-              "prize_tier": "none"
-            },
-            {
-              "strategy": "overdue",
-              "strategy_label": "遺漏策略",
-              "strategy_summary": "依目前連續未開期數，選取遺漏最久的號碼",
-              "numbers": [
-                3,
-                4,
-                6,
-                35,
-                38
-              ],
-              "special": null,
-              "status": "evaluated",
-              "main_hit": 0,
-              "actual_numbers": [
-                2,
-                5,
-                10,
-                25,
-                39
-              ],
-              "prize_tier": "none"
-            },
-            {
-              "strategy": "balanced",
-              "strategy_label": "均衡策略",
-              "strategy_summary": "冷熱、遺漏、奇偶與區間分布綜合平衡",
-              "numbers": [
-                6,
-                16,
-                17,
-                23,
-                33
-              ],
-              "special": null,
-              "status": "evaluated",
-              "main_hit": 0,
-              "actual_numbers": [
-                2,
-                5,
-                10,
-                25,
-                39
-              ],
-              "prize_tier": "none"
-            },
-            {
-              "strategy": "weighted_random",
-              "strategy_label": "加權隨機策略",
-              "strategy_summary": "依出現頻率加權抽樣（固定種子，結果可重現）",
-              "numbers": [
-                3,
-                13,
-                24,
-                25,
-                36
-              ],
-              "special": null,
-              "status": "evaluated",
-              "main_hit": 1,
-              "actual_numbers": [
-                2,
-                5,
-                10,
-                25,
-                39
-              ],
-              "prize_tier": "none"
-            }
-          ],
-          "blind_zone": {
-            "numbers": [
-              2,
-              5,
-              7,
-              8,
-              9,
-              10,
-              15,
-              19,
-              20,
-              21,
-              26,
-              27,
-              28,
-              29,
-              30,
-              31,
-              32,
-              34,
-              37,
-              39
-            ],
-            "union_count": 19,
-            "actual_hits": [
-              2,
-              5,
-              10,
-              39
-            ],
-            "hit_count": 4
-          }
         }
       ],
       "stats": {
-        "as_of_draw_number": "115000303",
-        "as_of_draw_date": "2026-12-16",
+        "as_of_draw_number": "115000304",
+        "as_of_draw_date": "2026-12-17",
         "range": "all",
-        "total_draws": 6047,
+        "total_draws": 6048,
         "hot_numbers": [
           37,
           5,
@@ -2981,7 +2968,7 @@
         ],
         "max_overdue": {
           "number": 3,
-          "draws_since": 22
+          "draws_since": 23
         },
         "frequency_top": [
           {
@@ -2996,7 +2983,7 @@
           },
           {
             "number": 17,
-            "count": 815,
+            "count": 816,
             "rank": 3
           },
           {
@@ -3063,51 +3050,46 @@
         "overdue_top": [
           {
             "number": 3,
-            "draws_since": 22
+            "draws_since": 23
           },
           {
             "number": 7,
-            "draws_since": 20
+            "draws_since": 21
           },
           {
             "number": 24,
-            "draws_since": 19
-          },
-          {
-            "number": 6,
-            "draws_since": 18
+            "draws_since": 20
           },
           {
             "number": 15,
-            "draws_since": 14
+            "draws_since": 15
           },
           {
             "number": 13,
-            "draws_since": 13
+            "draws_since": 14
           },
           {
             "number": 35,
-            "draws_since": 13
+            "draws_since": 14
           },
           {
             "number": 20,
-            "draws_since": 11
-          },
-          {
-            "number": 8,
-            "draws_since": 10
+            "draws_since": 12
           },
           {
             "number": 1,
-            "draws_since": 9
+            "draws_since": 10
+          },
+          {
+            "number": 18,
+            "draws_since": 10
+          },
+          {
+            "number": 22,
+            "draws_since": 10
           }
         ],
         "odd_even_trend": [
-          {
-            "draw_number": "115000274",
-            "odd": 2,
-            "even": 3
-          },
           {
             "draw_number": "115000275",
             "odd": 3,
@@ -3252,10 +3234,26 @@
             "draw_number": "115000303",
             "odd": 2,
             "even": 3
+          },
+          {
+            "draw_number": "115000304",
+            "odd": 3,
+            "even": 2
           }
         ]
       },
       "recent_draws": [
+        {
+          "draw_number": "115000304",
+          "draw_date": "2026-12-17",
+          "numbers": [
+            6,
+            8,
+            17,
+            29,
+            33
+          ]
+        },
         {
           "draw_number": "115000303",
           "draw_date": "2026-12-16",
@@ -3354,17 +3352,6 @@
             33,
             38
           ]
-        },
-        {
-          "draw_number": "115000294",
-          "draw_date": "2026-12-05",
-          "numbers": [
-            1,
-            17,
-            18,
-            22,
-            39
-          ]
         }
       ]
     },
@@ -3372,14 +3359,14 @@
       "game_type": "3d",
       "game_name": "三星彩",
       "draw_info": {
-        "next_draw_date": "2026-12-17",
-        "next_draw_number": "115000304",
+        "next_draw_date": "2026-12-18",
+        "next_draw_number": "115000305",
         "jackpot_kind": "fixed",
         "jackpot_value": "5,000"
       },
       "pending": {
-        "based_on_draw_number": "115000303",
-        "target_draw_number": "115000304",
+        "based_on_draw_number": "115000304",
+        "target_draw_number": "115000305",
         "predictions": [
           {
             "strategy": "hot",
@@ -3422,9 +3409,9 @@
             "strategy_label": "均衡策略",
             "strategy_summary": "冷熱、遺漏、奇偶與區間分布綜合平衡",
             "numbers": [
-              1,
-              0,
-              1
+              5,
+              5,
+              8
             ],
             "special": null,
             "status": "pending"
@@ -3432,6 +3419,93 @@
         ]
       },
       "recent_evaluated": [
+        {
+          "based_on_draw_number": "115000303",
+          "target_draw_number": "115000304",
+          "target_draw_date": "2026-12-17",
+          "predictions": [
+            {
+              "strategy": "hot",
+              "strategy_label": "熱號策略",
+              "strategy_summary": "依全部歷史出現次數，選取頻率最高的號碼",
+              "numbers": [
+                6,
+                2,
+                8
+              ],
+              "special": null,
+              "status": "evaluated",
+              "main_hit": 0,
+              "jackpot_match": false,
+              "actual_numbers": [
+                3,
+                2,
+                5
+              ],
+              "prize_tier": "none"
+            },
+            {
+              "strategy": "cold",
+              "strategy_label": "冷號策略",
+              "strategy_summary": "依全部歷史出現次數，選取頻率最低的號碼",
+              "numbers": [
+                9,
+                1,
+                1
+              ],
+              "special": null,
+              "status": "evaluated",
+              "main_hit": 0,
+              "jackpot_match": false,
+              "actual_numbers": [
+                3,
+                2,
+                5
+              ],
+              "prize_tier": "none"
+            },
+            {
+              "strategy": "overdue",
+              "strategy_label": "遺漏策略",
+              "strategy_summary": "依目前連續未開期數，選取遺漏最久的號碼",
+              "numbers": [
+                3,
+                5,
+                3
+              ],
+              "special": null,
+              "status": "evaluated",
+              "main_hit": 0,
+              "jackpot_match": false,
+              "actual_numbers": [
+                3,
+                2,
+                5
+              ],
+              "prize_tier": "none"
+            },
+            {
+              "strategy": "balanced",
+              "strategy_label": "均衡策略",
+              "strategy_summary": "冷熱、遺漏、奇偶與區間分布綜合平衡",
+              "numbers": [
+                1,
+                0,
+                1
+              ],
+              "special": null,
+              "status": "evaluated",
+              "main_hit": 0,
+              "jackpot_match": false,
+              "actual_numbers": [
+                3,
+                2,
+                5
+              ],
+              "prize_tier": "none"
+            }
+          ]
+        },
         {
           "based_on_draw_number": "115000302",
           "target_draw_number": "115000303",
@@ -3605,100 +3679,13 @@
               "prize_tier": "none"
             }
           ]
-        },
-        {
-          "based_on_draw_number": "115000300",
-          "target_draw_number": "115000301",
-          "target_draw_date": "2026-12-14",
-          "predictions": [
-            {
-              "strategy": "hot",
-              "strategy_label": "熱號策略",
-              "strategy_summary": "依全部歷史出現次數，選取頻率最高的號碼",
-              "numbers": [
-                6,
-                2,
-                8
-              ],
-              "special": null,
-              "status": "evaluated",
-              "main_hit": 0,
-              "jackpot_match": false,
-              "actual_numbers": [
-                6,
-                5,
-                9
-              ],
-              "prize_tier": "none"
-            },
-            {
-              "strategy": "cold",
-              "strategy_label": "冷號策略",
-              "strategy_summary": "依全部歷史出現次數，選取頻率最低的號碼",
-              "numbers": [
-                9,
-                1,
-                1
-              ],
-              "special": null,
-              "status": "evaluated",
-              "main_hit": 0,
-              "jackpot_match": false,
-              "actual_numbers": [
-                6,
-                5,
-                9
-              ],
-              "prize_tier": "none"
-            },
-            {
-              "strategy": "overdue",
-              "strategy_label": "遺漏策略",
-              "strategy_summary": "依目前連續未開期數，選取遺漏最久的號碼",
-              "numbers": [
-                3,
-                5,
-                3
-              ],
-              "special": null,
-              "status": "evaluated",
-              "main_hit": 0,
-              "jackpot_match": false,
-              "actual_numbers": [
-                6,
-                5,
-                9
-              ],
-              "prize_tier": "none"
-            },
-            {
-              "strategy": "balanced",
-              "strategy_label": "均衡策略",
-              "strategy_summary": "冷熱、遺漏、奇偶與區間分布綜合平衡",
-              "numbers": [
-                2,
-                8,
-                9
-              ],
-              "special": null,
-              "status": "evaluated",
-              "main_hit": 1,
-              "jackpot_match": false,
-              "actual_numbers": [
-                6,
-                5,
-                9
-              ],
-              "prize_tier": "third"
-            }
-          ]
         }
       ],
       "stats": {
-        "as_of_draw_number": "115000303",
-        "as_of_draw_date": "2026-12-16",
+        "as_of_draw_number": "115000304",
+        "as_of_draw_date": "2026-12-17",
         "range": "all",
-        "total_draws": 6047,
+        "total_draws": 6048,
         "hot_numbers": null,
         "cold_numbers": null,
         "frequency_top": null,
@@ -3751,7 +3738,7 @@
               },
               {
                 "number": 3,
-                "count": 580,
+                "count": 581,
                 "rank": 9
               },
               {
@@ -3763,43 +3750,43 @@
             "overdue_top": [
               {
                 "number": 3,
-                "draws_since": 6046
+                "draws_since": 6047
               },
               {
                 "number": 6,
-                "draws_since": 6045
+                "draws_since": 6046
               },
               {
                 "number": 2,
-                "draws_since": 6044
+                "draws_since": 6045
               },
               {
                 "number": 0,
-                "draws_since": 6043
+                "draws_since": 6044
               },
               {
                 "number": 7,
-                "draws_since": 6042
+                "draws_since": 6043
               },
               {
                 "number": 4,
-                "draws_since": 6040
+                "draws_since": 6041
               },
               {
                 "number": 5,
-                "draws_since": 6037
+                "draws_since": 6038
               },
               {
                 "number": 9,
-                "draws_since": 6025
+                "draws_since": 6026
               },
               {
                 "number": 1,
-                "draws_since": 6024
+                "draws_since": 6025
               },
               {
                 "number": 8,
-                "draws_since": 6009
+                "draws_since": 6010
               }
             ],
             "hot_numbers": [
@@ -3819,7 +3806,7 @@
             "frequency_top": [
               {
                 "number": 2,
-                "count": 630,
+                "count": 631,
                 "rank": 1
               },
               {
@@ -3871,43 +3858,43 @@
             "overdue_top": [
               {
                 "number": 5,
-                "draws_since": 6046
+                "draws_since": 6047
               },
               {
                 "number": 9,
-                "draws_since": 6045
+                "draws_since": 6046
               },
               {
                 "number": 1,
-                "draws_since": 6044
+                "draws_since": 6045
               },
               {
                 "number": 3,
-                "draws_since": 6043
+                "draws_since": 6044
               },
               {
                 "number": 0,
-                "draws_since": 6042
+                "draws_since": 6043
               },
               {
                 "number": 7,
-                "draws_since": 6039
+                "draws_since": 6040
               },
               {
                 "number": 4,
-                "draws_since": 6031
+                "draws_since": 6032
               },
               {
                 "number": 2,
-                "draws_since": 6028
+                "draws_since": 6029
               },
               {
                 "number": 6,
-                "draws_since": 6020
+                "draws_since": 6021
               },
               {
                 "number": 8,
-                "draws_since": 6014
+                "draws_since": 6015
               }
             ],
             "hot_numbers": [
@@ -3947,7 +3934,7 @@
               },
               {
                 "number": 5,
-                "count": 613,
+                "count": 614,
                 "rank": 5
               },
               {
@@ -3979,43 +3966,43 @@
             "overdue_top": [
               {
                 "number": 3,
-                "draws_since": 6046
+                "draws_since": 6047
               },
               {
                 "number": 4,
-                "draws_since": 6045
+                "draws_since": 6046
               },
               {
                 "number": 0,
-                "draws_since": 6044
+                "draws_since": 6045
               },
               {
                 "number": 9,
-                "draws_since": 6043
+                "draws_since": 6044
               },
               {
                 "number": 7,
-                "draws_since": 6041
+                "draws_since": 6042
               },
               {
                 "number": 8,
-                "draws_since": 6038
+                "draws_since": 6039
               },
               {
                 "number": 6,
-                "draws_since": 6034
+                "draws_since": 6035
               },
               {
                 "number": 1,
-                "draws_since": 6027
+                "draws_since": 6028
               },
               {
                 "number": 5,
-                "draws_since": 6025
+                "draws_since": 6026
               },
               {
                 "number": 2,
-                "draws_since": 6022
+                "draws_since": 6023
               }
             ],
             "hot_numbers": [
@@ -4032,6 +4019,15 @@
         ]
       },
       "recent_draws": [
+        {
+          "draw_number": "115000304",
+          "draw_date": "2026-12-17",
+          "numbers": [
+            3,
+            2,
+            5
+          ]
+        },
         {
           "draw_number": "115000303",
           "draw_date": "2026-12-16",
@@ -4112,15 +4108,6 @@
             4,
             0
           ]
-        },
-        {
-          "draw_number": "115000294",
-          "draw_date": "2026-12-05",
-          "numbers": [
-            2,
-            5,
-            2
-          ]
         }
       ]
     },
@@ -4128,14 +4115,14 @@
       "game_type": "4d",
       "game_name": "四星彩",
       "draw_info": {
-        "next_draw_date": "2026-12-17",
-        "next_draw_number": "115000304",
+        "next_draw_date": "2026-12-18",
+        "next_draw_number": "115000305",
         "jackpot_kind": "fixed",
         "jackpot_value": "50,000"
       },
       "pending": {
-        "based_on_draw_number": "115000303",
-        "target_draw_number": "115000304",
+        "based_on_draw_number": "115000304",
+        "target_draw_number": "115000305",
         "predictions": [
           {
             "strategy": "hot",
@@ -4181,10 +4168,10 @@
             "strategy_label": "均衡策略",
             "strategy_summary": "冷熱、遺漏、奇偶與區間分布綜合平衡",
             "numbers": [
-              6,
-              0,
-              9,
-              6
+              3,
+              1,
+              3,
+              2
             ],
             "special": null,
             "status": "pending"
@@ -4192,6 +4179,101 @@
         ]
       },
       "recent_evaluated": [
+        {
+          "based_on_draw_number": "115000303",
+          "target_draw_number": "115000304",
+          "target_draw_date": "2026-12-17",
+          "predictions": [
+            {
+              "strategy": "hot",
+              "strategy_label": "熱號策略",
+              "strategy_summary": "依全部歷史出現次數，選取頻率最高的號碼",
+              "numbers": [
+                6,
+                4,
+                6,
+                3
+              ],
+              "special": null,
+              "status": "evaluated",
+              "main_hit": 0,
+              "jackpot_match": false,
+              "actual_numbers": [
+                7,
+                7,
+                7,
+                2
+              ],
+              "prize_tier": "none"
+            },
+            {
+              "strategy": "cold",
+              "strategy_label": "冷號策略",
+              "strategy_summary": "依全部歷史出現次數，選取頻率最低的號碼",
+              "numbers": [
+                8,
+                0,
+                0,
+                2
+              ],
+              "special": null,
+              "status": "evaluated",
+              "main_hit": 1,
+              "jackpot_match": false,
+              "actual_numbers": [
+                7,
+                7,
+                7,
+                2
+              ],
+              "prize_tier": "none"
+            },
+            {
+              "strategy": "overdue",
+              "strategy_label": "遺漏策略",
+              "strategy_summary": "依目前連續未開期數，選取遺漏最久的號碼",
+              "numbers": [
+                8,
+                8,
+                9,
+                4
+              ],
+              "special": null,
+              "status": "evaluated",
+              "main_hit": 0,
+              "jackpot_match": false,
+              "actual_numbers": [
+                7,
+                7,
+                7,
+                2
+              ],
+              "prize_tier": "none"
+            },
+            {
+              "strategy": "balanced",
+              "strategy_label": "均衡策略",
+              "strategy_summary": "冷熱、遺漏、奇偶與區間分布綜合平衡",
+              "numbers": [
+                6,
+                0,
+                9,
+                6
+              ],
+              "special": null,
+              "status": "evaluated",
+              "main_hit": 0,
+              "jackpot_match": false,
+              "actual_numbers": [
+                7,
+                7,
+                7,
+                2
+              ],
+              "prize_tier": "none"
+            }
+          ]
+        },
         {
           "based_on_draw_number": "115000302",
           "target_draw_number": "115000303",
@@ -4381,108 +4463,13 @@
               "prize_tier": "none"
             }
           ]
-        },
-        {
-          "based_on_draw_number": "115000300",
-          "target_draw_number": "115000301",
-          "target_draw_date": "2026-12-14",
-          "predictions": [
-            {
-              "strategy": "hot",
-              "strategy_label": "熱號策略",
-              "strategy_summary": "依全部歷史出現次數，選取頻率最高的號碼",
-              "numbers": [
-                6,
-                4,
-                6,
-                3
-              ],
-              "special": null,
-              "status": "evaluated",
-              "main_hit": 0,
-              "jackpot_match": false,
-              "actual_numbers": [
-                0,
-                6,
-                2,
-                4
-              ],
-              "prize_tier": "none"
-            },
-            {
-              "strategy": "cold",
-              "strategy_label": "冷號策略",
-              "strategy_summary": "依全部歷史出現次數，選取頻率最低的號碼",
-              "numbers": [
-                8,
-                0,
-                0,
-                2
-              ],
-              "special": null,
-              "status": "evaluated",
-              "main_hit": 0,
-              "jackpot_match": false,
-              "actual_numbers": [
-                0,
-                6,
-                2,
-                4
-              ],
-              "prize_tier": "none"
-            },
-            {
-              "strategy": "overdue",
-              "strategy_label": "遺漏策略",
-              "strategy_summary": "依目前連續未開期數，選取遺漏最久的號碼",
-              "numbers": [
-                8,
-                8,
-                9,
-                4
-              ],
-              "special": null,
-              "status": "evaluated",
-              "main_hit": 1,
-              "jackpot_match": false,
-              "actual_numbers": [
-                0,
-                6,
-                2,
-                4
-              ],
-              "prize_tier": "none"
-            },
-            {
-              "strategy": "balanced",
-              "strategy_label": "均衡策略",
-              "strategy_summary": "冷熱、遺漏、奇偶與區間分布綜合平衡",
-              "numbers": [
-                2,
-                9,
-                4,
-                6
-              ],
-              "special": null,
-              "status": "evaluated",
-              "main_hit": 0,
-              "jackpot_match": false,
-              "actual_numbers": [
-                0,
-                6,
-                2,
-                4
-              ],
-              "prize_tier": "none"
-            }
-          ]
         }
       ],
       "stats": {
-        "as_of_draw_number": "115000303",
-        "as_of_draw_date": "2026-12-16",
+        "as_of_draw_number": "115000304",
+        "as_of_draw_date": "2026-12-17",
         "range": "all",
-        "total_draws": 6047,
+        "total_draws": 6048,
         "hot_numbers": null,
         "cold_numbers": null,
         "frequency_top": null,
@@ -4525,7 +4512,7 @@
               },
               {
                 "number": 7,
-                "count": 595,
+                "count": 596,
                 "rank": 7
               },
               {
@@ -4547,43 +4534,43 @@
             "overdue_top": [
               {
                 "number": 8,
-                "draws_since": 6046
+                "draws_since": 6047
               },
               {
                 "number": 3,
-                "draws_since": 6045
+                "draws_since": 6046
               },
               {
                 "number": 5,
-                "draws_since": 6044
+                "draws_since": 6045
               },
               {
                 "number": 9,
-                "draws_since": 6043
+                "draws_since": 6044
               },
               {
                 "number": 6,
-                "draws_since": 6041
+                "draws_since": 6042
               },
               {
                 "number": 7,
-                "draws_since": 6039
+                "draws_since": 6040
               },
               {
                 "number": 2,
-                "draws_since": 6038
+                "draws_since": 6039
               },
               {
                 "number": 1,
-                "draws_since": 6032
+                "draws_since": 6033
               },
               {
                 "number": 4,
-                "draws_since": 6030
+                "draws_since": 6031
               },
               {
                 "number": 0,
-                "draws_since": 6018
+                "draws_since": 6019
               }
             ],
             "hot_numbers": [
@@ -4643,7 +4630,7 @@
               },
               {
                 "number": 7,
-                "count": 586,
+                "count": 587,
                 "rank": 9
               },
               {
@@ -4655,43 +4642,43 @@
             "overdue_top": [
               {
                 "number": 8,
-                "draws_since": 6046
+                "draws_since": 6047
               },
               {
                 "number": 7,
-                "draws_since": 6045
+                "draws_since": 6046
               },
               {
                 "number": 5,
-                "draws_since": 6044
+                "draws_since": 6045
               },
               {
                 "number": 0,
-                "draws_since": 6042
+                "draws_since": 6043
               },
               {
                 "number": 4,
-                "draws_since": 6040
+                "draws_since": 6041
               },
               {
                 "number": 6,
-                "draws_since": 6039
+                "draws_since": 6040
               },
               {
                 "number": 1,
-                "draws_since": 6038
+                "draws_since": 6039
               },
               {
                 "number": 2,
-                "draws_since": 6032
+                "draws_since": 6033
               },
               {
                 "number": 3,
-                "draws_since": 6030
+                "draws_since": 6031
               },
               {
                 "number": 9,
-                "draws_since": 6018
+                "draws_since": 6019
               }
             ],
             "hot_numbers": [
@@ -4726,7 +4713,7 @@
               },
               {
                 "number": 7,
-                "count": 609,
+                "count": 610,
                 "rank": 4
               },
               {
@@ -4763,43 +4750,43 @@
             "overdue_top": [
               {
                 "number": 9,
-                "draws_since": 6046
+                "draws_since": 6047
               },
               {
                 "number": 6,
-                "draws_since": 6045
+                "draws_since": 6046
               },
               {
                 "number": 1,
-                "draws_since": 6043
+                "draws_since": 6044
               },
               {
                 "number": 8,
-                "draws_since": 6042
+                "draws_since": 6043
               },
               {
                 "number": 5,
-                "draws_since": 6040
+                "draws_since": 6041
               },
               {
                 "number": 4,
-                "draws_since": 6038
+                "draws_since": 6039
               },
               {
                 "number": 2,
-                "draws_since": 6036
+                "draws_since": 6037
               },
               {
                 "number": 7,
-                "draws_since": 6034
+                "draws_since": 6035
               },
               {
                 "number": 0,
-                "draws_since": 6030
+                "draws_since": 6031
               },
               {
                 "number": 3,
-                "draws_since": 6029
+                "draws_since": 6030
               }
             ],
             "hot_numbers": [
@@ -4864,50 +4851,50 @@
               },
               {
                 "number": 2,
-                "count": 573,
+                "count": 574,
                 "rank": 10
               }
             ],
             "overdue_top": [
               {
                 "number": 4,
-                "draws_since": 6046
+                "draws_since": 6047
               },
               {
                 "number": 1,
-                "draws_since": 6045
+                "draws_since": 6046
               },
               {
                 "number": 6,
-                "draws_since": 6044
+                "draws_since": 6045
               },
               {
                 "number": 5,
-                "draws_since": 6042
+                "draws_since": 6043
               },
               {
                 "number": 3,
-                "draws_since": 6039
+                "draws_since": 6040
               },
               {
                 "number": 2,
-                "draws_since": 6038
+                "draws_since": 6039
               },
               {
                 "number": 7,
-                "draws_since": 6034
+                "draws_since": 6035
               },
               {
                 "number": 9,
-                "draws_since": 6033
+                "draws_since": 6034
               },
               {
                 "number": 8,
-                "draws_since": 6029
+                "draws_since": 6030
               },
               {
                 "number": 0,
-                "draws_since": 6012
+                "draws_since": 6013
               }
             ],
             "hot_numbers": [
@@ -4924,6 +4911,16 @@
         ]
       },
       "recent_draws": [
+        {
+          "draw_number": "115000304",
+          "draw_date": "2026-12-17",
+          "numbers": [
+            7,
+            7,
+            7,
+            2
+          ]
+        },
         {
           "draw_number": "115000303",
           "draw_date": "2026-12-16",
@@ -5012,16 +5009,6 @@
             7,
             0,
             6
-          ]
-        },
-        {
-          "draw_number": "115000294",
-          "draw_date": "2026-12-05",
-          "numbers": [
-            8,
-            3,
-            8,
-            8
           ]
         }
       ]
