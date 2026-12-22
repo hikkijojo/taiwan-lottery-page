@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T18:00:01+08:00",
+  "generated_at": "2026-12-22T21:34:19+08:00",
   "disclaimer": "以下號碼依歷史統計產生，僅供娛樂參考，不保證中獎。",
   "games": [
     {
@@ -1180,8 +1180,8 @@
       "game_type": "lotto",
       "game_name": "大樂透",
       "draw_info": {
-        "next_draw_date": "2026-12-22",
-        "next_draw_number": "115000116",
+        "next_draw_date": "2026-12-25",
+        "next_draw_number": "115000117",
         "jackpot_kind": "guaranteed",
         "jackpot_value": "1.0億"
       },
@@ -2320,7 +2320,7 @@
       "game_type": "539",
       "game_name": "今彩539",
       "draw_info": {
-        "next_draw_date": "2026-12-22",
+        "next_draw_date": "2026-12-23",
         "next_draw_number": "115000308",
         "jackpot_kind": "fixed",
         "jackpot_value": "800萬"
@@ -3363,7 +3363,7 @@
       "game_type": "3d",
       "game_name": "三星彩",
       "draw_info": {
-        "next_draw_date": "2026-12-22",
+        "next_draw_date": "2026-12-23",
         "next_draw_number": "115000308",
         "jackpot_kind": "fixed",
         "jackpot_value": "5,000"
@@ -4119,7 +4119,7 @@
       "game_type": "4d",
       "game_name": "四星彩",
       "draw_info": {
-        "next_draw_date": "2026-12-22",
+        "next_draw_date": "2026-12-23",
         "next_draw_number": "115000308",
         "jackpot_kind": "fixed",
         "jackpot_value": "50,000"
